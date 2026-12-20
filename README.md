@@ -6,13 +6,33 @@ from hourly Istanbulkart entries, and three solvers for the least crowded route 
 compared against the exact optimum.
 
 - Original project: spring 2025, YZV 202E Optimization for Data Science, Istanbul Technical University, with
-  Gonca Kaplan.
+  Gonca Kaplan and Sude Dilay Tunç.
 - Rebuilt: December 2026. The rebuild turns the notebook into a package, builds the network from the official
   timetable instead of scraped station lists, and evaluates the solvers on 1,600 random trips.
+- **Data period: 2024.** Crowding comes from the ridership of **February 2024**, and the timetable is the IBB GTFS
+  feed whose service calendars run from 31 December 2022 to 31 December 2024. All results describe the network
+  and passenger flows of that period; lines opened later and changes in ridership since then are not reflected,
+  and another month or year would give different crowding values and routes.
+
+## Optimization and search techniques
+
+| Technique | Where it is used |
+|---|---|
+| Graph modelling | Platforms (one line at one station) as nodes; ride, transfer and boarding edges carry time, crowding and headway-based waiting for the day type and hour |
+| Dijkstra's algorithm (binary heap) | Exact shortest route under the generalised cost; reference for every other solver |
+| A* search | Admissible and consistent heuristic (straight-line distance / fastest network speed), computed for all nodes at once with NumPy; same routes as Dijkstra with 24% fewer node expansions |
+| Multi-objective scalarisation | One cost that combines minutes, crowding (weight λ) and transfers (penalty τ) |
+| Resource-constrained shortest path | Least crowded route subject to a travel-time budget (fastest + 5 or + 10 minutes) |
+| Branch and bound | Exact solver: depth-first enumeration of loop-free routes, pruning a branch when its time plus the A* lower bound exceeds the budget |
+| Lagrangian relaxation (parametric λ sweep) | Relaxes the time constraint into the cost; reaches only routes on the convex hull of the time-crowding trade-off |
+| Bayesian optimisation | Gaussian process search over (λ, τ) with a penalty for exceeding the budget; compared against the exact optimum |
+| Pareto front | Routes not beaten on both time and crowding, used to explain where the λ sweep fails |
+| Union-find | Groups platforms connected by transfers into stations, deterministically named |
+| Experimental evaluation | 1,517 trips at four times of the week; optimality rate, relative gap and run time of each solver against the exact solution |
 
 ## Result in one paragraph
 
-On a Monday at 08:00 the fastest route from Kadıköy to Levent takes 44 minutes through Ayrılık Çeşmesi, Marmaray
+With February 2024 crowding, on a Monday at 08:00 the fastest route from Kadıköy to Levent takes 44 minutes through Ayrılık Çeşmesi, Marmaray
 and Yenikapı. Accepting up to 10 more minutes, the least crowded route goes through Sirkeci, the T1 tram and the
 historic Tünel funicular to Şişhane, avoiding Yenikapı: 51 minutes with 18% less crowd exposure. Over 400 random
 trips at four times of the week, **69% of trips have a less crowded route within 10 extra minutes** (45 to 48%
@@ -31,7 +51,7 @@ used under the IBB Open Data License. `metro_route.network.download` fetches the
 
 | Source | Used for |
 |---|---|
-| [Public Transport GTFS Data](https://data.ibb.gov.tr/dataset/public-transport-gtfs-data) | lines, station order and coordinates, run times between stations (median over all trips), trains per hour for weekdays, Saturdays and Sundays |
+| [Public Transport GTFS Data](https://data.ibb.gov.tr/dataset/public-transport-gtfs-data), service period 2023 - 2024 | lines, station order and coordinates, run times between stations (median over all trips), trains per hour for weekdays, Saturdays and Sundays |
 | [Rail System Station Points](https://data.ibb.gov.tr/dataset/rayli-sistem-istasyon-noktalari-verisi) | coordinates of M11, T5 and F4, which the GTFS feed does not contain |
 | [Rail Systems Transfer Information](https://data.ibb.gov.tr/dataset/rayli-sistemlere-ait-aktarma-bilgileri) | check of the transfer list |
 | [Hourly Public Transport Data Set](https://data.ibb.gov.tr/dataset/hourly-public-transport-data-set), February 2024 | entries per station code and hour (29 days, 3.1 to 3.2 million rail entries per weekday) |
@@ -103,7 +123,7 @@ of each slot (90 to 98 trips with service).
 
 ## Results
 
-The fastest route takes a median of 58 minutes with 2.0 transfers on average.
+All numbers below use the February 2024 ridership and the 2023 - 2024 timetable. The fastest route takes a median of 58 minutes with 2.0 transfers on average.
 
 | Time | Budget | Trips with a less crowded route | Median saving on those trips | Median extra minutes | λ sweep optimal | Bayesian opt. optimal |
 |---|---|---|---|---|---|---|
@@ -200,7 +220,8 @@ docs/figures/      figures in this README
 
 ## Authors
 
-[Büşra Şahin](https://github.com/busraa6) and [Gonca Kaplan](https://github.com/itu-itis23-kaplang22). The original
+[Büşra Şahin](https://github.com/busraa6), [Gonca Kaplan](https://github.com/itu-itis23-kaplang22) and
+[Sude Dilay Tunç](https://github.com/sudilay). The original
 project was the term project of YZV 202E at Istanbul Technical University (spring 2025); the rebuild was done in
 December 2026.
 
