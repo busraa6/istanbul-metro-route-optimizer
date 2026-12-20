@@ -5,10 +5,8 @@ time against station crowding. The network is built from the official IBB timeta
 from hourly Istanbulkart entries, and three solvers for the least crowded route within a time budget are
 compared against the exact optimum.
 
-- Original project: spring 2025, YZV 202E Optimization for Data Science, Istanbul Technical University, with
-  Gonca Kaplan and Sude Dilay Tunç.
-- Rebuilt: December 2026. The rebuild turns the notebook into a package, builds the network from the official
-  timetable instead of scraped station lists, and evaluates the solvers on 1,600 random trips.
+- Course project of YZV 202E Optimization for Data Science, Istanbul Technical University (spring 2025),
+  with Gonca Kaplan and Sude Dilay Tunç; this version dates from December 2026.
 - **Data period: 2024.** Crowding comes from the ridership of **February 2024**, and the timetable is the IBB GTFS
   feed whose service calendars run from 31 December 2022 to 31 December 2024. All results describe the network
   and passenger flows of that period; lines opened later and changes in ridership since then are not reflected,
@@ -157,17 +155,6 @@ All numbers below use the February 2024 ridership and the 2023 - 2024 timetable.
 and returns the same cost every time. On a graph of 288 nodes, computing the heuristic costs about as much as the
 expansions it saves: both take a median of 0.3 ms per search.
 
-## Changes from the original project
-
-| Original (spring 2025) | Rebuild (December 2026) |
-|---|---|
-| Station order scraped from metro.istanbul and marmaray.istanbul | Lines, station order, run times and headways from the official GTFS feed; M11, T5 and F4 from IBB station coordinates |
-| 2 minutes between stations, 5 minutes per transfer | Timetabled run times; transfers with walking time from the platform distance and waiting time from the headway at that hour |
-| Transfers from station-name similarity, corrected by hand | Transfers from platform distance, checked against the official transfer list |
-| Passenger totals per day and six time bands | Mean entries per platform for every weekday and hour |
-| A* with a cost combining passenger counts, transfers and route length; Bayesian optimisation of the weights | One cost in minutes, A* with an admissible heuristic, least crowded route within a time budget solved exactly and compared with a λ sweep and Bayesian optimisation |
-| Interactive notebook widget | Command-line planner and a reproducible experiment script |
-
 ## Reproduce
 
 ```bash
@@ -222,8 +209,7 @@ docs/figures/      figures in this README
 
 [Büşra Şahin](https://github.com/busraa6), [Gonca Kaplan](https://github.com/itu-itis23-kaplang22) and
 [Sude Dilay Tunç](https://github.com/sudilay). The original
-project was the term project of YZV 202E at Istanbul Technical University (spring 2025); the rebuild was done in
-December 2026.
+project was the term project of YZV 202E at Istanbul Technical University (spring 2025); this version dates from December 2026.
 
 ## License
 
