@@ -1,0 +1,129 @@
+from,to,metres,walk_minutes
+B1:Bostancı,M8:Bostancı,389,6.4
+B1:Söğütlüçeşme,B1S:Söğütlüçeşme,0,2.0
+B1:Ayrılıkçeşme,B1S:Ayrılıkçeşme,0,2.0
+B1:Ayrılıkçeşme,M4:Ayrılık Çeşmesi,16,2.0
+B1:Üsküdar,B1S:Üsküdar,0,2.0
+B1:Üsküdar,M5:Üsküdar,97,2.35
+B1:Sirkeci,B1S:Sirkeci,0,2.0
+B1:Sirkeci,T1:Sirkeci,207,3.88
+B1:Yenikapı,B1S:Yenikapı,0,2.0
+B1:Yenikapı,M1A:Yenikapı,117,2.62
+B1:Yenikapı,M1B:Yenikapı,117,2.62
+B1:Yenikapı,M2:Yenikapı,179,3.49
+B1:Kazlıçeşme,B1S:Kazlıçeşme,0,2.0
+B1:Zeytinburnu,B1S:Zeytinburnu,0,2.0
+B1:Halkalı,B2:Halkalı,0,2.0
+B1S:Söğütlüçeşme,B1:Söğütlüçeşme,0,2.0
+B1S:Ayrılıkçeşme,B1:Ayrılıkçeşme,0,2.0
+B1S:Ayrılıkçeşme,M4:Ayrılık Çeşmesi,16,2.0
+B1S:Üsküdar,B1:Üsküdar,0,2.0
+B1S:Üsküdar,M5:Üsküdar,97,2.35
+B1S:Sirkeci,B1:Sirkeci,0,2.0
+B1S:Sirkeci,T1:Sirkeci,207,3.88
+B1S:Yenikapı,B1:Yenikapı,0,2.0
+B1S:Yenikapı,M1A:Yenikapı,117,2.62
+B1S:Yenikapı,M1B:Yenikapı,117,2.62
+B1S:Yenikapı,M2:Yenikapı,179,3.49
+B1S:Kazlıçeşme,B1:Kazlıçeşme,0,2.0
+B1S:Zeytinburnu,B1:Zeytinburnu,0,2.0
+B2:Halkalı,B1:Halkalı,0,2.0
+F1:Taksim,M2:Taksim,189,3.62
+F1:Kabataş,T1:Kabataş,77,2.07
+F2:Karaköy,T1:Karaköy,105,2.46
+F2:Beyoğlu,M2:Şişhane,102,2.42
+F3:Seyrantepe,M2A:Seyrantepe,275,4.82
+M1A:Yenikapı,B1:Yenikapı,117,2.62
+M1A:Yenikapı,B1S:Yenikapı,117,2.62
+M1A:Yenikapı,M1B:Yenikapı,0,2.0
+M1A:Yenikapı,M2:Yenikapı,79,2.1
+M1A:Aksaray,M1B:Aksaray,0,2.0
+M1A:Aksaray,T1:Yusufpaşa,217,4.01
+M1A:Emniyet - Fatih,M1B:Emniyet - Fatih,0,2.0
+M1A:Topkapı - Ulubatlı,M1B:Topkapı - Ulubatlı,0,2.0
+M1A:Topkapı - Ulubatlı,T4:Vatan,161,3.24
+M1A:Bayrampaşa - Maltepe,M1B:Bayrampaşa - Maltepe,0,2.0
+M1A:Sağmalcılar,M1B:Sağmalcılar,0,2.0
+M1A:Kocatepe,M1B:Kocatepe,0,2.0
+M1A:Otogar,M1B:Otogar,0,2.0
+M1A:Zeytinburnu,T1:Zeytinburnu,44,2.0
+M1B:Yenikapı,B1:Yenikapı,117,2.62
+M1B:Yenikapı,B1S:Yenikapı,117,2.62
+M1B:Yenikapı,M1A:Yenikapı,0,2.0
+M1B:Yenikapı,M2:Yenikapı,79,2.1
+M1B:Aksaray,M1A:Aksaray,0,2.0
+M1B:Aksaray,T1:Yusufpaşa,217,4.01
+M1B:Emniyet - Fatih,M1A:Emniyet - Fatih,0,2.0
+M1B:Topkapı - Ulubatlı,M1A:Topkapı - Ulubatlı,0,2.0
+M1B:Topkapı - Ulubatlı,T4:Vatan,161,3.24
+M1B:Bayrampaşa - Maltepe,M1A:Bayrampaşa - Maltepe,0,2.0
+M1B:Sağmalcılar,M1A:Sağmalcılar,0,2.0
+M1B:Kocatepe,M1A:Kocatepe,0,2.0
+M1B:Otogar,M1A:Otogar,0,2.0
+M1B:Kirazlı Bağcılar,M3:Kirazlı Bağcılar,0,2.0
+M2:Yenikapı,B1:Yenikapı,179,3.49
+M2:Yenikapı,B1S:Yenikapı,179,3.49
+M2:Yenikapı,M1A:Yenikapı,79,2.1
+M2:Yenikapı,M1B:Yenikapı,79,2.1
+M2:Vezneciler - İstanbul Ü.,T1:Laleli - İstanbul Ü.,297,5.12
+M2:Haliç,T5:Küçükpazar,312,5.33
+M2:Şişhane,F2:Beyoğlu,102,2.42
+M2:Taksim,F1:Taksim,189,3.62
+M2:Şişli - Mecidiyeköy,M7:Mecidiyeköy,183,3.54
+M2:Gayrettepe,M11:Gayrettepe,211,3.93
+M2:Levent,M6:Levent,109,2.51
+M2:Sanayi Mahallesi,M2A:Sanayi Mahallesi,0,2.0
+M2A:Sanayi Mahallesi,M2:Sanayi Mahallesi,0,2.0
+M2A:Seyrantepe,F3:Seyrantepe,275,4.82
+M3:Kirazlı Bağcılar,M1B:Kirazlı Bağcılar,0,2.0
+M3:Mahmutbey,M7:Mahmutbey,82,2.14
+M3:İkitelli Sanayi,M3A:İkitelli Sanayi,0,2.0
+M3:İkitelli Sanayi,M9:İkitelli Sanayi,20,2.0
+M3A:İkitelli Sanayi,M3:İkitelli Sanayi,0,2.0
+M3A:İkitelli Sanayi,M9:İkitelli Sanayi,20,2.0
+M3A:Ziya Gökalp Mah.,M9:Ziya Gökalp Mah.,0,2.0
+M3A:Olimpiyat,M9:Olimpiyat,0,2.0
+M4:Kadıköy,T3:İskele Cami,56,2.0
+M4:Ayrılık Çeşmesi,B1:Ayrılıkçeşme,16,2.0
+M4:Ayrılık Çeşmesi,B1S:Ayrılıkçeşme,16,2.0
+M4:Kozyatağı,M8:Kozyatağı,247,4.43
+M5:Üsküdar,B1:Üsküdar,97,2.35
+M5:Üsküdar,B1S:Üsküdar,97,2.35
+M5:Dudullu,M8:Dudullu,81,2.12
+M6:Levent,M2:Levent,109,2.51
+M6:Boğaziçi Üniversitesi,F4:Rumeli Hisarüstü,71,2.0
+M7:Mecidiyeköy,M2:Şişli - Mecidiyeköy,183,3.54
+M7:Kağıthane,M11:Kağıthane,265,4.68
+M7:Alibeyköy,T5:Alibeyköy Metro,75,2.04
+M7:Karadeniz Mah.,T4:KİPTAŞ Venezia,84,2.17
+M7:Mahmutbey,M3:Mahmutbey,82,2.14
+M8:Bostancı,B1:Bostancı,389,6.4
+M8:Kozyatağı,M4:Kozyatağı,247,4.43
+M8:Dudullu,M5:Dudullu,81,2.12
+M9:İkitelli Sanayi,M3:İkitelli Sanayi,20,2.0
+M9:İkitelli Sanayi,M3A:İkitelli Sanayi,20,2.0
+M9:Ziya Gökalp Mah.,M3A:Ziya Gökalp Mah.,0,2.0
+M9:Olimpiyat,M3A:Olimpiyat,0,2.0
+T1:Zeytinburnu,M1A:Zeytinburnu,44,2.0
+T1:Topkapı,T4:Topkapı,80,2.11
+T1:Yusufpaşa,M1A:Aksaray,217,4.01
+T1:Yusufpaşa,M1B:Aksaray,217,4.01
+T1:Laleli - İstanbul Ü.,M2:Vezneciler - İstanbul Ü.,297,5.12
+T1:Sirkeci,B1:Sirkeci,207,3.88
+T1:Sirkeci,B1S:Sirkeci,207,3.88
+T1:Eminönü,T5:Eminönü,276,4.83
+T1:Karaköy,F2:Karaköy,105,2.46
+T1:Kabataş,F1:Kabataş,77,2.07
+T3:İskele Cami,M4:Kadıköy,56,2.0
+T4:Topkapı,T1:Topkapı,80,2.11
+T4:Vatan,M1A:Topkapı - Ulubatlı,161,3.24
+T4:Vatan,M1B:Topkapı - Ulubatlı,161,3.24
+T4:KİPTAŞ Venezia,M7:Karadeniz Mah.,84,2.17
+TF2:Eyüp,T5:Eyüpsultan Teleferik,95,2.32
+M11:Gayrettepe,M2:Gayrettepe,211,3.93
+M11:Kağıthane,M7:Kağıthane,265,4.68
+T5:Eminönü,T1:Eminönü,276,4.83
+T5:Küçükpazar,M2:Haliç,312,5.33
+T5:Eyüpsultan Teleferik,TF2:Eyüp,95,2.32
+T5:Alibeyköy Metro,M7:Alibeyköy,75,2.04
+F4:Rumeli Hisarüstü,M6:Boğaziçi Üniversitesi,71,2.0

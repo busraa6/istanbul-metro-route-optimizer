@@ -1,0 +1,178 @@
+{
+ "network": {
+  "lines": 26,
+  "platforms": 288,
+  "stations": 236,
+  "ride_edges": 524,
+  "transfer_edges": 128,
+  "estimated_lines": [
+   "F4",
+   "M11",
+   "T5"
+  ],
+  "mode_speed_kmh": {
+   "cable car": 6.9,
+   "funicular": 15.8,
+   "metro": 35.7,
+   "rail": 37.6,
+   "tram": 15.1
+  },
+  "estimated_rides": 49
+ },
+ "ridership": {
+  "days": {
+   "0": 4,
+   "1": 4,
+   "2": 4,
+   "3": 5,
+   "4": 4,
+   "5": 4,
+   "6": 4
+  },
+  "first_day": "2024-02-01",
+  "last_day": "2024-02-29",
+  "codes": 337,
+  "codes_matched": 314,
+  "entries_matched_share": 0.9799723080026225,
+  "crowding_reference_per_hour": 2971.25
+ },
+ "search": {
+  "pairs": 1517,
+  "mean_expanded": {
+   "dijkstra": 151.5326301911668,
+   "astar": 114.62755438365194
+  },
+  "median_ms": {
+   "dijkstra": 0.31849998049438,
+   "astar": 0.31430000672116876
+  }
+ },
+ "budget": [
+  {
+   "slot": "Monday 08:00",
+   "extra_minutes": 5.0,
+   "pairs": 386,
+   "share_with_less_crowded_route": 0.4585492227979275,
+   "median_crowd_reduction_when_better": 0.08169809620669122,
+   "mean_crowd_reduction_all": 0.05018058680200155,
+   "median_extra_minutes_when_better": 4.0738095238095156,
+   "sweep_optimal_share": 0.8549222797927462,
+   "bayes_optimal_share": 0.8469387755102041,
+   "bayes_pairs": 98,
+   "median_exact_ms": 2.9854000022169203,
+   "median_sweep_ms": 4.239150002831593,
+   "median_bayes_ms": 1016.2568999803625
+  },
+  {
+   "slot": "Monday 08:00",
+   "extra_minutes": 10.0,
+   "pairs": 386,
+   "share_with_less_crowded_route": 0.689119170984456,
+   "median_crowd_reduction_when_better": 0.10998359882878694,
+   "mean_crowd_reduction_all": 0.09599840916041462,
+   "median_extra_minutes_when_better": 7.286666666666665,
+   "sweep_optimal_share": 0.7538860103626943,
+   "bayes_optimal_share": 0.7142857142857143,
+   "bayes_pairs": 98,
+   "median_exact_ms": 7.972700026584789,
+   "median_sweep_ms": 4.2696999735198915,
+   "median_bayes_ms": 936.3159000058658
+  },
+  {
+   "slot": "Wednesday 13:00",
+   "extra_minutes": 5.0,
+   "pairs": 386,
+   "share_with_less_crowded_route": 0.4637305699481865,
+   "median_crowd_reduction_when_better": 0.08373934816052053,
+   "mean_crowd_reduction_all": 0.048237043559314796,
+   "median_extra_minutes_when_better": 3.566666666666677,
+   "sweep_optimal_share": 0.8471502590673575,
+   "bayes_optimal_share": 0.8061224489795918,
+   "bayes_pairs": 98,
+   "median_exact_ms": 2.9383499932009727,
+   "median_sweep_ms": 4.238850000547245,
+   "median_bayes_ms": 909.373050002614
+  },
+  {
+   "slot": "Wednesday 13:00",
+   "extra_minutes": 10.0,
+   "pairs": 386,
+   "share_with_less_crowded_route": 0.689119170984456,
+   "median_crowd_reduction_when_better": 0.10308704053985457,
+   "mean_crowd_reduction_all": 0.09518024331263758,
+   "median_extra_minutes_when_better": 7.186666666666653,
+   "sweep_optimal_share": 0.7564766839378239,
+   "bayes_optimal_share": 0.6836734693877551,
+   "bayes_pairs": 98,
+   "median_exact_ms": 7.333599991397932,
+   "median_sweep_ms": 4.218149959342554,
+   "median_bayes_ms": 890.7905500091147
+  },
+  {
+   "slot": "Thursday 18:00",
+   "extra_minutes": 5.0,
+   "pairs": 392,
+   "share_with_less_crowded_route": 0.45408163265306123,
+   "median_crowd_reduction_when_better": 0.10436111128497522,
+   "mean_crowd_reduction_all": 0.06242368476917131,
+   "median_extra_minutes_when_better": 3.7285160575858214,
+   "sweep_optimal_share": 0.798469387755102,
+   "bayes_optimal_share": 0.7857142857142857,
+   "bayes_pairs": 98,
+   "median_exact_ms": 3.902399999788031,
+   "median_sweep_ms": 7.086350000463426,
+   "median_bayes_ms": 1661.6073000186589
+  },
+  {
+   "slot": "Thursday 18:00",
+   "extra_minutes": 10.0,
+   "pairs": 392,
+   "share_with_less_crowded_route": 0.6913265306122449,
+   "median_crowd_reduction_when_better": 0.1324224011039331,
+   "mean_crowd_reduction_all": 0.11836331957116865,
+   "median_extra_minutes_when_better": 6.947272727272733,
+   "sweep_optimal_share": 0.7295918367346939,
+   "bayes_optimal_share": 0.6326530612244898,
+   "bayes_pairs": 98,
+   "median_exact_ms": 10.341549990698695,
+   "median_sweep_ms": 6.992550013819709,
+   "median_bayes_ms": 1388.9666000031866
+  },
+  {
+   "slot": "Saturday 15:00",
+   "extra_minutes": 5.0,
+   "pairs": 353,
+   "share_with_less_crowded_route": 0.47592067988668557,
+   "median_crowd_reduction_when_better": 0.08766755628235118,
+   "mean_crowd_reduction_all": 0.04424321073065558,
+   "median_extra_minutes_when_better": 3.566666666666663,
+   "sweep_optimal_share": 0.8526912181303116,
+   "bayes_optimal_share": 0.7777777777777778,
+   "bayes_pairs": 90,
+   "median_exact_ms": 3.687000018544495,
+   "median_sweep_ms": 4.3892000103369355,
+   "median_bayes_ms": 1949.7868999897037
+  },
+  {
+   "slot": "Saturday 15:00",
+   "extra_minutes": 10.0,
+   "pairs": 353,
+   "share_with_less_crowded_route": 0.6912181303116147,
+   "median_crowd_reduction_when_better": 0.09958010949713753,
+   "mean_crowd_reduction_all": 0.08693953050401396,
+   "median_extra_minutes_when_better": 6.69863636363635,
+   "sweep_optimal_share": 0.7790368271954674,
+   "bayes_optimal_share": 0.6888888888888889,
+   "bayes_pairs": 90,
+   "median_exact_ms": 9.068400016985834,
+   "median_sweep_ms": 4.353200027253479,
+   "median_bayes_ms": 1891.9081999920309
+  }
+ ],
+ "slots": [
+  "Monday 08:00",
+  "Wednesday 13:00",
+  "Thursday 18:00",
+  "Saturday 15:00"
+ ]
+}

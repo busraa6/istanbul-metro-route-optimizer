@@ -1,0 +1,17 @@
+[13:30:49] 26 lines, 288 platforms, 236 stations, 524 ride edges, 128 transfer edges
+[13:30:49] station codes matched: 314 of 337, 98.0% of entries
+[13:30:49] crowding reference (95th percentile of weekday daytime station-hours): 2971 entries per hour
+[13:36:02] Monday 08:00: 400 pairs in 313 s
+[13:40:40] Wednesday 13:00: 400 pairs in 278 s
+[13:48:48] Thursday 18:00: 400 pairs in 488 s
+[13:56:15] Saturday 15:00: 400 pairs in 447 s
+[13:56:15] Monday 08:00 +5 min: 46% of pairs have a less crowded route, median reduction 8%, sweep optimal 85%, Bayes optimal 85%
+[13:56:15] Monday 08:00 +10 min: 69% of pairs have a less crowded route, median reduction 11%, sweep optimal 75%, Bayes optimal 71%
+[13:56:15] Wednesday 13:00 +5 min: 46% of pairs have a less crowded route, median reduction 8%, sweep optimal 85%, Bayes optimal 81%
+[13:56:15] Wednesday 13:00 +10 min: 69% of pairs have a less crowded route, median reduction 10%, sweep optimal 76%, Bayes optimal 68%
+[13:56:15] Thursday 18:00 +5 min: 45% of pairs have a less crowded route, median reduction 10%, sweep optimal 80%, Bayes optimal 79%
+[13:56:15] Thursday 18:00 +10 min: 69% of pairs have a less crowded route, median reduction 13%, sweep optimal 73%, Bayes optimal 63%
+[13:56:15] Saturday 15:00 +5 min: 48% of pairs have a less crowded route, median reduction 9%, sweep optimal 85%, Bayes optimal 78%
+[13:56:15] Saturday 15:00 +10 min: 69% of pairs have a less crowded route, median reduction 10%, sweep optimal 78%, Bayes optimal 69%
+[13:56:15] search: Dijkstra expands 152 nodes on average, A* 115
+[13:56:15] done

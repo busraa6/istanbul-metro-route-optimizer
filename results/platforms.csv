@@ -1,0 +1,289 @@
+platform,line,mode,station,order,lat,lon,estimated,group
+B1:Gebze,B1,rail,Gebze,0,40.7842492519915,29.4095634828195,False,Gebze
+B1:Darıca,B1,rail,Darıca,1,40.7914192062897,29.3918381727911,False,Darıca
+B1:Osmangazi,B1,rail,Osmangazi,2,40.7992722879167,29.3800141019468,False,Osmangazi
+B1:Fatih,B1,rail,Fatih,3,40.8076260643992,29.3639258834218,False,Fatih
+B1:Çayırova,B1,rail,Çayırova,4,40.8104982886506,29.3475125745724,False,Çayırova
+B1:Tuzla,B1,rail,Tuzla,5,40.8299524360082,29.3223601331439,False,Tuzla
+B1:İçmeler,B1,rail,İçmeler,6,40.8456508904887,29.3000611746553,False,İçmeler
+B1:Aydıntepe,B1,rail,Aydıntepe,7,40.8522885876792,29.2931664014893,False,Aydıntepe
+B1:Güzelyalı,B1,rail,Güzelyalı,8,40.8568547122426,29.2834955974544,False,Güzelyalı
+B1:Tersane,B1,rail,Tersane,9,40.8609774863764,29.2733636213888,False,Tersane
+B1:Kaynarca,B1,rail,Kaynarca,10,40.8713029434192,29.2560336339024,False,Kaynarca
+B1:Pendik,B1,rail,Pendik,11,40.8802067715332,29.2316720558041,False,Pendik (B1)
+B1:Yunus,B1,rail,Yunus,12,40.8845046267267,29.2105353314047,False,Yunus
+B1:Kartal,B1,rail,Kartal,13,40.8886128831676,29.1911901410005,False,Kartal (B1)
+B1:Başak,B1,rail,Başak,14,40.8905590782827,29.1773527136764,False,Başak
+B1:Atalar,B1,rail,Atalar,15,40.8985880196095,29.1694542074836,False,Atalar
+B1:Cevizli,B1,rail,Cevizli,16,40.9100151224824,29.1560454699434,False,Cevizli
+B1:Maltepe,B1,rail,Maltepe,17,40.9206463835831,29.1335259970986,False,Maltepe (B1)
+B1:Süreyya Plajı,B1,rail,Süreyya Plajı,18,40.9268299858791,29.1242047148349,False,Süreyya Plajı
+B1:İdealtepe,B1,rail,İdealtepe,19,40.9378068714961,29.1142558579521,False,İdealtepe
+B1:Küçükyalı,B1,rail,Küçükyalı,20,40.9462573975736,29.1068216034401,False,Küçükyalı (B1)
+B1:Bostancı,B1,rail,Bostancı,21,40.9538001484529,29.0950591485625,False,Bostancı (B1/M8)
+B1:Suadiye,B1,rail,Suadiye,22,40.9604752408322,29.0844186912134,False,Suadiye
+B1:Erenköy,B1,rail,Erenköy,23,40.9714092751695,29.0764726675955,False,Erenköy
+B1:Göztepe,B1,rail,Göztepe,24,40.9791648388466,29.0625591735035,False,Göztepe (B1)
+B1:Feneryolu,B1,rail,Feneryolu,25,40.9786961509793,29.0490084626684,False,Feneryolu
+B1:Söğütlüçeşme,B1,rail,Söğütlüçeşme,26,40.990902337839,29.0376279458605,False,Söğütlüçeşme
+B1:Ayrılıkçeşme,B1,rail,Ayrılıkçeşme,27,41.000142555216,29.0301410162619,False,Ayrılıkçeşme
+B1:Üsküdar,B1,rail,Üsküdar,28,41.025756685677,29.0137932912137,False,Üsküdar
+B1:Sirkeci,B1,rail,Sirkeci,29,41.013545950893,28.9770540249921,False,Sirkeci
+B1:Yenikapı,B1,rail,Yenikapı,30,41.004779309437,28.9495799493274,False,Yenikapı
+B1:Kazlıçeşme,B1,rail,Kazlıçeşme,31,40.992686765903,28.9168834698481,False,Kazlıçeşme
+B1:Zeytinburnu,B1,rail,Zeytinburnu,32,40.9858745807536,28.9054462645074,False,Zeytinburnu (B1/B1S)
+B1:Yenimahalle,B1,rail,Yenimahalle,33,40.9817390460176,28.8810507091285,False,Yenimahalle (B1)
+B1:Bakırköy,B1,rail,Bakırköy,34,40.9802655959296,28.8723187722271,False,Bakırköy
+B1:Ataköy,B1,rail,Ataköy,35,40.9802168588159,28.8562250170243,False,Ataköy
+B1:Yeşilyurt,B1,rail,Yeşilyurt,36,40.9654758614525,28.8372823708532,False,Yeşilyurt
+B1:Yeşilköy,B1,rail,Yeşilköy,37,40.9626579916415,28.8248828840576,False,Yeşilköy
+B1:Florya Akvaryum,B1,rail,Florya Akvaryum,38,40.9677718222994,28.7970462624679,False,Florya Akvaryum
+B1:Florya,B1,rail,Florya,39,40.9729629167419,28.7874770796778,False,Florya
+B1:Küçükçekmece,B1,rail,Küçükçekmece,40,40.9885301752163,28.7729538518441,False,Küçükçekmece
+B1:Mustafa Kemal,B1,rail,Mustafa Kemal,41,41.0062789769983,28.7739502215087,False,Mustafa Kemal
+B1:Halkalı,B1,rail,Halkalı,42,41.0178427940864,28.7664382511562,False,Halkalı
+B1S:Söğütlüçeşme,B1S,rail,Söğütlüçeşme,0,40.990902337839,29.0376279458605,False,Söğütlüçeşme
+B1S:Ayrılıkçeşme,B1S,rail,Ayrılıkçeşme,1,41.000142555216,29.0301410162619,False,Ayrılıkçeşme
+B1S:Üsküdar,B1S,rail,Üsküdar,2,41.025756685677,29.0137932912137,False,Üsküdar
+B1S:Sirkeci,B1S,rail,Sirkeci,3,41.013545950893,28.9770540249921,False,Sirkeci
+B1S:Yenikapı,B1S,rail,Yenikapı,4,41.004779309437,28.9495799493274,False,Yenikapı
+B1S:Kazlıçeşme,B1S,rail,Kazlıçeşme,5,40.992686765903,28.9168834698481,False,Kazlıçeşme
+B1S:Zeytinburnu,B1S,rail,Zeytinburnu,6,40.9858745807536,28.9054462645074,False,Zeytinburnu (B1/B1S)
+B2:Halkalı,B2,rail,Halkalı,0,41.0178427940864,28.7664382511562,False,Halkalı
+B2:Konut Birlik,B2,rail,Konut Birlik,1,41.0347259518404,28.7632680871857,False,Konut Birlik
+B2:Altınşehir,B2,rail,Altınşehir,2,41.0479107181971,28.7478913887338,False,Altınşehir (B2)
+B2:Ispartakule,B2,rail,Ispartakule,3,41.0633428069307,28.6992848293957,False,Ispartakule
+B2:Bahçeşehir,B2,rail,Bahçeşehir,4,41.0841902407978,28.6793350375517,False,Bahçeşehir
+F1:Taksim,F1,funicular,Taksim,0,41.0367093597346,28.9868020056073,False,Taksim
+F1:Kabataş,F1,funicular,Kabataş,1,41.034035945894,28.9919382357446,False,Kabataş
+F2:Karaköy,F2,funicular,Karaköy,0,41.022940952746,28.9740328697418,False,Karaköy
+F2:Beyoğlu,F2,funicular,Beyoğlu,1,41.0283272434873,28.9740534725524,False,Beyoğlu
+F3:Seyrantepe,F3,funicular,Seyrantepe,0,41.1032348607507,28.9944292324866,False,Seyrantepe
+F3:Vadistanbul,F3,funicular,Vadistanbul,1,41.1075118827412,28.9884376566552,False,Vadistanbul
+M1A:Yenikapı,M1A,metro,Yenikapı,0,41.0055889749704,28.9504763048026,False,Yenikapı
+M1A:Aksaray,M1A,metro,Aksaray,1,41.0118336168054,28.9480142509061,False,Aksaray (M1A/M1B/T1)
+M1A:Emniyet - Fatih,M1A,metro,Emniyet - Fatih,2,41.0180878838371,28.9390726953577,False,Emniyet - Fatih
+M1A:Topkapı - Ulubatlı,M1A,metro,Topkapı - Ulubatlı,3,41.0242744642296,28.9301593427226,False,Vatan
+M1A:Bayrampaşa - Maltepe,M1A,metro,Bayrampaşa - Maltepe,4,41.0340986755539,28.9202215300997,False,Bayrampaşa - Maltepe
+M1A:Sağmalcılar,M1A,metro,Sağmalcılar,5,41.0408611500858,28.907215848711,False,Sağmalcılar (M1A/M1B)
+M1A:Kocatepe,M1A,metro,Kocatepe,6,41.0484362470592,28.8953790356148,False,Kocatepe
+M1A:Otogar,M1A,metro,Otogar,7,41.0401653171935,28.8945397252346,False,Otogar
+M1A:Terazidere,M1A,metro,Terazidere,8,41.0303208277531,28.8979599915658,False,Terazidere
+M1A:Davutpaşa - YTÜ,M1A,metro,Davutpaşa - YTÜ,9,41.0204598865262,28.9002684122021,False,Davutpaşa - YTÜ
+M1A:Merter,M1A,metro,Merter,10,41.0076214135945,28.89616225506,False,Merter
+M1A:Zeytinburnu,M1A,metro,Zeytinburnu,11,41.0017078745043,28.8897522790228,False,Zeytinburnu (M1A/T1)
+M1A:Bakırköy - İncirli,M1A,metro,Bakırköy - İncirli,12,40.9966160825921,28.8753718648843,False,Bakırköy - İncirli
+M1A:Bahçelievler,M1A,metro,Bahçelievler,13,40.9953653937984,28.8634453783509,False,Bahçelievler
+M1A:Ataköy - Şirinevler,M1A,metro,Ataköy - Şirinevler,14,40.9913597842939,28.84600340808,False,Ataköy - Şirinevler
+M1A:Yenibosna,M1A,metro,Yenibosna,15,40.9893339040064,28.8367653223975,False,Yenibosna
+M1A:DTM - İstanbul Fuar Merkezi,M1A,metro,DTM - İstanbul Fuar Merkezi,16,40.9866517091208,28.8285315338388,False,DTM - İstanbul Fuar Merkezi
+M1A:Atatürk Havalimanı,M1A,metro,Atatürk Havalimanı,17,40.9797456967691,28.821101976118,False,Atatürk Havalimanı
+M1B:Yenikapı,M1B,metro,Yenikapı,0,41.0055889749704,28.9504763048026,False,Yenikapı
+M1B:Aksaray,M1B,metro,Aksaray,1,41.0118336168054,28.9480142509061,False,Aksaray (M1A/M1B/T1)
+M1B:Emniyet - Fatih,M1B,metro,Emniyet - Fatih,2,41.0180878838371,28.9390726953577,False,Emniyet - Fatih
+M1B:Topkapı - Ulubatlı,M1B,metro,Topkapı - Ulubatlı,3,41.0242744642296,28.9301593427226,False,Vatan
+M1B:Bayrampaşa - Maltepe,M1B,metro,Bayrampaşa - Maltepe,4,41.0340986755539,28.9202215300997,False,Bayrampaşa - Maltepe
+M1B:Sağmalcılar,M1B,metro,Sağmalcılar,5,41.0408611500858,28.907215848711,False,Sağmalcılar (M1A/M1B)
+M1B:Kocatepe,M1B,metro,Kocatepe,6,41.0484362470592,28.8953790356148,False,Kocatepe
+M1B:Otogar,M1B,metro,Otogar,7,41.0401653171935,28.8945397252346,False,Otogar
+M1B:Esenler,M1B,metro,Esenler,8,41.0375829540142,28.8884491188251,False,Esenler
+M1B:Menderes,M1B,metro,Menderes,9,41.042771940903,28.8785139158581,False,Menderes
+M1B:Üçyüzlü,M1B,metro,Üçyüzlü,10,41.0367162138874,28.8706200110709,False,Üçyüzlü
+M1B:Bağcılar Meydan,M1B,metro,Bağcılar Meydan,11,41.034512257638,28.8561035196153,False,Bağcılar Meydan
+M1B:Kirazlı Bağcılar,M1B,metro,Kirazlı Bağcılar,12,41.0324464811341,28.8424279385886,False,Kirazlı Bağcılar
+M2:Yenikapı,M2,metro,Yenikapı,0,41.0055856643852,28.9514201470928,False,Yenikapı
+M2:Vezneciler - İstanbul Ü.,M2,metro,Vezneciler - İstanbul Ü.,1,41.0122648277611,28.9598347808513,False,Laleli - İstanbul Ü.
+M2:Haliç,M2,metro,Haliç,2,41.0224347819803,28.9664222620715,False,Haliç
+M2:Şişhane,M2,metro,Şişhane,3,41.0282867343718,28.9728430137634,False,Beyoğlu
+M2:Taksim,M2,metro,Taksim,4,41.0381693890196,28.9856532993196,False,Taksim
+M2:Osmanbey,M2,metro,Osmanbey,5,41.0535647799909,28.9872835345161,False,Osmanbey
+M2:Şişli - Mecidiyeköy,M2,metro,Şişli - Mecidiyeköy,6,41.0649123229773,28.9932507088685,False,Mecidiyeköy
+M2:Gayrettepe,M2,metro,Gayrettepe,7,41.0690840301626,29.0108399732289,False,Gayrettepe
+M2:Levent,M2,metro,Levent,8,41.0764700957238,29.0142414197347,False,Levent
+M2:4. Levent,M2,metro,4. Levent,9,41.0857962889064,29.0067830766709,False,4. Levent
+M2:Sanayi Mahallesi,M2,metro,Sanayi Mahallesi,10,41.0942485393645,29.0050972813071,False,Sanayi Mahallesi
+M2:İTÜ - Ayazağa,M2,metro,İTÜ - Ayazağa,11,41.1081033115205,29.0208037521076,False,İTÜ - Ayazağa
+M2:Atatürk Oto Sanayi,M2,metro,Atatürk Oto Sanayi,12,41.1179730168801,29.0241945058981,False,Atatürk Oto Sanayi
+M2:Darüşşafaka,M2,metro,Darüşşafaka,13,41.1296555539858,29.0250358169142,False,Darüşşafaka
+M2:Hacıosman,M2,metro,Hacıosman,14,41.1398147745051,29.0305399270758,False,Hacıosman
+M2A:Sanayi Mahallesi,M2A,metro,Sanayi Mahallesi,0,41.0942485393645,29.0050972813071,False,Sanayi Mahallesi
+M2A:Seyrantepe,M2A,metro,Seyrantepe,1,41.100950933258,28.9956850231341,False,Seyrantepe
+M3:Kirazlı Bağcılar,M3,metro,Kirazlı Bağcılar,0,41.0324464811341,28.8424279385886,False,Kirazlı Bağcılar
+M3:Yenimahalle,M3,metro,Yenimahalle,1,41.0403554341069,28.8359418393538,False,Yenimahalle (M3)
+M3:Mahmutbey,M3,metro,Mahmutbey,2,41.0548431261061,28.8305284782751,False,Mahmutbey
+M3:İstoç,M3,metro,İstoç,3,41.0649978943867,28.8259631804791,False,İstoç
+M3:İkitelli Sanayi,M3,metro,İkitelli Sanayi,4,41.0724695319329,28.8024370660104,False,İkitelli Sanayi
+M3:Turgut Özal,M3,metro,Turgut Özal,5,41.0811835113226,28.7974089652028,False,Turgut Özal
+M3:Siteler,M3,metro,Siteler,6,41.0882009753161,28.7965144484037,False,Siteler
+M3:Başak Konutları,M3,metro,Başak Konutları,7,41.0976688498783,28.7912865207185,False,Başak Konutları
+M3:Başakşehir - Metrokent,M3,metro,Başakşehir - Metrokent,8,41.1075881721058,28.8014808964513,False,Başakşehir - Metrokent
+M3A:İkitelli Sanayi,M3A,metro,İkitelli Sanayi,0,41.0724695319329,28.8024370660104,False,İkitelli Sanayi
+M3A:Ziya Gökalp Mah.,M3A,metro,Ziya Gökalp Mah.,1,41.0744821901911,28.7865302451425,False,Ziya Gökalp Mah.
+M3A:Olimpiyat,M3A,metro,Olimpiyat,2,41.0796302943683,28.7672633963546,False,Olimpiyat
+M4:Kadıköy,M4,metro,Kadıköy,0,40.9904890769335,29.0220851430549,False,Kadıköy
+M4:Ayrılık Çeşmesi,M4,metro,Ayrılık Çeşmesi,1,41.0001169500652,29.0303244436632,False,Ayrılıkçeşme
+M4:Acıbadem,M4,metro,Acıbadem,2,41.0023151241925,29.0444793836691,False,Acıbadem
+M4:Ünalan,M4,metro,Ünalan,3,40.9981594534018,29.0599064006698,False,Ünalan
+M4:Göztepe,M4,metro,Göztepe,4,40.9940377190958,29.0707210328901,False,Göztepe (M4)
+M4:Yenisahra,M4,metro,Yenisahra,5,40.9846745964878,29.0904623720437,False,Yenisahra
+M4:Kozyatağı,M4,metro,Kozyatağı,6,40.9752914076595,29.09966815661,False,Kozyatağı
+M4:Bostancı,M4,metro,Bostancı,7,40.9646730796373,29.105255233294,False,Bostancı (M4)
+M4:Küçükyalı,M4,metro,Küçükyalı,8,40.9489343981305,29.1220045901994,False,Küçükyalı (M4)
+M4:Maltepe,M4,metro,Maltepe,9,40.9358034015939,29.1395866329637,False,Maltepe (M4)
+M4:Huzurevi,M4,metro,Huzurevi,10,40.930029570472,29.1469097710282,False,Huzurevi
+M4:Gülsuyu,M4,metro,Gülsuyu,11,40.9238099027252,29.1546374214962,False,Gülsuyu
+M4:Esenkent,M4,metro,Esenkent,12,40.9208673892338,29.1663777593056,False,Esenkent
+M4:Hastane - Adliye,M4,metro,Hastane - Adliye,13,40.9163856352708,29.1781270333674,False,Hastane - Adliye
+M4:Soğanlık,M4,metro,Soğanlık,14,40.9132928905822,29.1923944540199,False,Soğanlık
+M4:Kartal,M4,metro,Kartal,15,40.906623568073,29.2114034519071,False,Kartal (M4)
+M4:Yakacık - Adnan Kahveci,M4,metro,Yakacık - Adnan Kahveci,16,40.8958347283613,29.2277786367932,False,Yakacık - Adnan Kahveci
+M4:Pendik,M4,metro,Pendik,17,40.8885250272582,29.2389965921206,False,Pendik (M4)
+M4:Tavşantepe,M4,metro,Tavşantepe,18,40.8823435097341,29.2485406762663,False,Tavşantepe
+M5:Üsküdar,M5,metro,Üsküdar,0,41.0252969925315,29.012815573145,False,Üsküdar
+M5:Fıstık Ağacı,M5,metro,Fıstık Ağacı,1,41.028253706863,29.028844654965,False,Fıstık Ağacı
+M5:Bağlarbaşı,M5,metro,Bağlarbaşı,2,41.0219145673449,29.0364140056317,False,Bağlarbaşı
+M5:Altunizade,M5,metro,Altunizade,3,41.0219544920356,29.0482914336488,False,Altunizade
+M5:Kısıklı,M5,metro,Kısıklı,4,41.0221826659493,29.0620828308547,False,Kısıklı
+M5:Bulgurlu,M5,metro,Bulgurlu,5,41.0163439849385,29.0762438290312,False,Bulgurlu
+M5:Ümraniye,M5,metro,Ümraniye,6,41.0246243207448,29.0847807184142,False,Ümraniye
+M5:Çarşı,M5,metro,Çarşı,7,41.0259432807945,29.0973186220892,False,Çarşı (M5)
+M5:Yamanevler,M5,metro,Yamanevler,8,41.0241552371661,29.1087778320224,False,Yamanevler
+M5:Çakmak,M5,metro,Çakmak,9,41.0215634868382,29.1183668294138,False,Çakmak
+M5:Ihlamurkuyu,M5,metro,Ihlamurkuyu,10,41.0197580426646,29.1304154538733,False,Ihlamurkuyu
+M5:Altınşehir,M5,metro,Altınşehir,11,41.0165327184121,29.1405545656846,False,Altınşehir (M5)
+M5:İmam Hatip,M5,metro,İmam Hatip,12,41.0159496019903,29.1515645753739,False,İmam Hatip
+M5:Dudullu,M5,metro,Dudullu,13,41.0152649991171,29.1623218174753,False,Dudullu
+M5:Necip Fazıl,M5,metro,Necip Fazıl,14,41.0161569032958,29.1789874222568,False,Necip Fazıl
+M5:Çekmeköy,M5,metro,Çekmeköy,15,41.014508129211,29.1896594652918,False,Çekmeköy
+M6:Levent,M6,metro,Levent,0,41.0755087326161,29.0145215974892,False,Levent
+M6:Nispetiye,M6,metro,Nispetiye,1,41.0773106796729,29.0242490174937,False,Nispetiye
+M6:Etiler,M6,metro,Etiler,2,41.0823435460817,29.0375407815356,False,Etiler
+M6:Boğaziçi Üniversitesi,M6,metro,Boğaziçi Üniversitesi,3,41.0853512482004,29.0455710524811,False,Rumeli Hisarüstü
+M7:Yıldız,M7,metro,Yıldız,0,41.054110437965,29.0096778157258,False,Yıldız
+M7:Fulya,M7,metro,Fulya,1,41.0619944467856,29.0074130114981,False,Fulya
+M7:Mecidiyeköy,M7,metro,Mecidiyeköy,2,41.0652301997394,28.9953910663261,False,Mecidiyeköy
+M7:Çağlayan,M7,metro,Çağlayan,3,41.0706569133825,28.980483448202,False,Çağlayan
+M7:Kağıthane,M7,metro,Kağıthane,4,41.0795639496745,28.9733006430688,False,Kağıthane
+M7:Nurtepe,M7,metro,Nurtepe,5,41.0797649096915,28.9635421453215,False,Nurtepe
+M7:Alibeyköy,M7,metro,Alibeyköy,6,41.0791146520719,28.9496326544121,False,Alibeyköy
+M7:Çırçır Mah.,M7,metro,Çırçır Mah.,7,41.0802283123228,28.9362253203942,False,Çırçır Mah.
+M7:Veysel Karani - Akşemsettin,M7,metro,Veysel Karani - Akşemsettin,8,41.0796856699043,28.9281017455959,False,Veysel Karani - Akşemsettin
+M7:Yeşilpınar,M7,metro,Yeşilpınar,9,41.0823042033906,28.9183127582142,False,Yeşilpınar
+M7:Kazım Karabekir,M7,metro,Kazım Karabekir,10,41.0853738982524,28.9083979482139,False,Kazım Karabekir
+M7:Yenimahalle,M7,metro,Yenimahalle,11,41.0838545404984,28.8926872572221,False,Yenimahalle (M7)
+M7:Karadeniz Mah.,M7,metro,Karadeniz Mah.,12,41.0811903035045,28.8750662124106,False,Karadeniz Mah.
+M7:Tekstilkent - Giyimkent,M7,metro,Tekstilkent - Giyimkent,13,41.0714904541811,28.8669783971087,False,Tekstilkent - Giyimkent
+M7:Oruç Reis - Yüzyıl,M7,metro,Oruç Reis - Yüzyıl,14,41.0628471178965,28.8553800127648,False,Oruç Reis - Yüzyıl
+M7:Göztepe Mah.,M7,metro,Göztepe Mah.,15,41.0568370073966,28.8481313919665,False,Göztepe Mah.
+M7:Mahmutbey,M7,metro,Mahmutbey,16,41.0549034307309,28.8315007415636,False,Mahmutbey
+M8:Bostancı,M8,metro,Bostancı,0,40.9508865308299,29.0976189809682,False,Bostancı (B1/M8)
+M8:Emin Ali Paşa,M8,metro,Emin Ali Paşa,1,40.9605472641736,29.0937084922833,False,Emin Ali Paşa
+M8:Ayşe Kadın,M8,metro,Ayşe Kadın,2,40.9667774716853,29.0867181509301,False,Ayşe Kadın
+M8:Kozyatağı,M8,metro,Kozyatağı,3,40.9775015583497,29.0999002371191,False,Kozyatağı
+M8:Küçükbakkalköy,M8,metro,Küçükbakkalköy,4,40.978918486515,29.1117414467837,False,Küçükbakkalköy
+M8:İçerenköy,M8,metro,İçerenköy,5,40.9789845394359,29.1264249060101,False,İçerenköy
+M8:Kayışdağı,M8,metro,Kayışdağı,6,40.9846900159072,29.1377306108189,False,Kayışdağı
+M8:Mevlana,M8,metro,Mevlana,7,40.9921564649613,29.1533571203819,False,Mevlana
+M8:İmes,M8,metro,İmes,8,41.0001481272248,29.1562117563822,False,İmes
+M8:Modoko - Keyap,M8,metro,Modoko - Keyap,9,41.0071876376377,29.161855313952,False,Modoko - Keyap
+M8:Dudullu,M8,metro,Dudullu,10,41.0152325914765,29.1632870725434,False,Dudullu
+M8:Huzur,M8,metro,Huzur,11,41.0226344202904,29.159551400444,False,Huzur
+M8:Parseller,M8,metro,Parseller,12,41.0312433529421,29.1526674021903,False,Parseller
+M9:Bahariye,M9,metro,Bahariye,0,41.0583950860259,28.7993743237804,False,Bahariye (M9)
+M9:Masko,M9,metro,Masko,1,41.0640636378475,28.8039976707914,False,Masko
+M9:İkitelli Sanayi,M9,metro,İkitelli Sanayi,2,41.0723883035522,28.8022299356406,False,İkitelli Sanayi
+M9:Ziya Gökalp Mah.,M9,metro,Ziya Gökalp Mah.,3,41.0744821901911,28.7865302451425,False,Ziya Gökalp Mah.
+M9:Olimpiyat,M9,metro,Olimpiyat,4,41.0796302943683,28.7672633963546,False,Olimpiyat
+T1:Bağcılar,T1,tram,Bağcılar,0,41.0330916170385,28.8606790107887,False,Bağcılar
+T1:Güneştepe,T1,tram,Güneştepe,1,41.0289758353477,28.8609517569911,False,Güneştepe
+T1:Yavuz Selim,T1,tram,Yavuz Selim,2,41.0240555726348,28.8633292547155,False,Yavuz Selim
+T1:Soğanlı,T1,tram,Soğanlı,3,41.0205416862755,28.867598155076,False,Soğanlı
+T1:Akıncılar,T1,tram,Akıncılar,4,41.0173329144763,28.8710206567902,False,Akıncılar
+T1:Güngören,T1,tram,Güngören,5,41.0152640023272,28.8774472201301,False,Güngören
+T1:Merter Teks. Mrk.,T1,tram,Merter Teks. Mrk.,6,41.0114887473295,28.8807770682549,False,Merter Teks. Mrk.
+T1:Mehmet Akif,T1,tram,Mehmet Akif,7,41.0058385220904,28.8816514379965,False,Mehmet Akif
+T1:Zeytinburnu,T1,tram,Zeytinburnu,8,41.0014489148265,28.8901443470437,False,Zeytinburnu (M1A/T1)
+T1:Mithatpaşa,T1,tram,Mithatpaşa,9,41.0033691509583,28.8998548025803,False,Mithatpaşa
+T1:Seyitnizam - Akşemsettin,T1,tram,Seyitnizam - Akşemsettin,10,41.0042113388634,28.9075322133652,False,Seyitnizam - Akşemsettin
+T1:Merkezefendi,T1,tram,Merkezefendi,11,41.0103654019054,28.9094986389762,False,Merkezefendi
+T1:Cevizlibağ - AÖY,T1,tram,Cevizlibağ - AÖY,12,41.0159700968284,28.9116074203566,False,Cevizlibağ - AÖY
+T1:Topkapı,T1,tram,Topkapı,13,41.0192120150008,28.9194286289524,False,Topkapı
+T1:Pazartekke,T1,tram,Pazartekke,14,41.0182694943094,28.9271027197295,False,Pazartekke
+T1:Çapa - Şehremini,T1,tram,Çapa - Şehremini,15,41.0157023692585,28.9324434137245,False,Çapa - Şehremini
+T1:Fındıkzade,T1,tram,Fındıkzade,16,41.0123115969242,28.9392260780777,False,Fındıkzade
+T1:Haseki,T1,tram,Haseki,17,41.0110334389878,28.9430534982223,False,Haseki
+T1:Yusufpaşa,T1,tram,Yusufpaşa,18,41.0099656814091,28.9472477520823,False,Aksaray (M1A/M1B/T1)
+T1:Aksaray,T1,tram,Aksaray,19,41.0096062438904,28.9539452429906,False,Aksaray (T1)
+T1:Laleli - İstanbul Ü.,T1,tram,Laleli - İstanbul Ü.,20,41.0095957161657,28.9597863712818,False,Laleli - İstanbul Ü.
+T1:Beyazıt - Kapalıçarşı,T1,tram,Beyazıt - Kapalıçarşı,21,41.0090300942008,28.9666544105142,False,Beyazıt - Kapalıçarşı
+T1:Çemberlitaş,T1,tram,Çemberlitaş,22,41.0084327683887,28.9712177796904,False,Çemberlitaş
+T1:Sultanahmet,T1,tram,Sultanahmet,23,41.0080807903255,28.9756364422636,False,Sultanahmet
+T1:Gülhane,T1,tram,Gülhane,24,41.0120113380929,28.9783890557377,False,Gülhane
+T1:Sirkeci,T1,tram,Sirkeci,25,41.0151864838897,28.9758978638831,False,Sirkeci
+T1:Eminönü,T1,tram,Eminönü,26,41.0174894537509,28.9731780435299,False,Eminönü
+T1:Karaköy,T1,tram,Karaköy,27,41.0221346688199,28.9746930341564,False,Karaköy
+T1:Tophane,T1,tram,Tophane,28,41.0269750176827,28.9807794370462,False,Tophane
+T1:Fındıklı - Mimar Sinan Ü.,T1,tram,Fındıklı - Mimar Sinan Ü.,29,41.0314568743665,28.9894457785001,False,Fındıklı - Mimar Sinan Ü.
+T1:Kabataş,T1,tram,Kabataş,30,41.0344412428863,28.9926834498965,False,Kabataş
+T3:İskele Cami,T3,tram,İskele Cami,0,40.9899871160039,29.0221433316777,False,Kadıköy
+T3:Çarşı,T3,tram,Çarşı,1,40.9911244241955,29.0254669478045,False,Çarşı (T3)
+T3:Altıyol,T3,tram,Altıyol,2,40.9897816869318,29.0289672614749,False,Altıyol
+T3:Bahariye,T3,tram,Bahariye,3,40.9878556649575,29.0285669249365,False,Bahariye (T3)
+T3:Kilise,T3,tram,Kilise,4,40.9860662998144,29.0279014979825,False,Kilise
+T3:Moda İlkokulu,T3,tram,Moda İlkokulu,5,40.9843004549085,29.0268939725225,False,Moda İlkokulu
+T3:Moda,T3,tram,Moda,6,40.9839202154875,29.0248236343485,False,Moda
+T3:Mühürdar,T3,tram,Mühürdar,7,40.985205071559,29.0213336192673,False,Mühürdar
+T3:Damga Sokak,T3,tram,Damga Sokak,8,40.9870544923473,29.0215289530854,False,Damga Sokak
+T3:Kadıköy İDO,T3,tram,Kadıköy İDO,9,40.9890064982532,29.0206229467494,False,Kadıköy İDO
+T4:Topkapı,T4,tram,Topkapı,0,41.0196954289287,28.9201421684085,False,Topkapı
+T4:Fetihkapı,T4,tram,Fetihkapı,1,41.0218077632236,28.9253079035622,False,Fetihkapı
+T4:Vatan,T4,tram,Vatan,2,41.0255507327904,28.9292476464492,False,Vatan
+T4:Edirnekapı,T4,tram,Edirnekapı,3,41.0314800034317,28.9340193232466,False,Edirnekapı
+T4:Şehitlik,T4,tram,Şehitlik,4,41.0341855645006,28.9282410819588,False,Şehitlik
+T4:Demirkapı,T4,tram,Demirkapı,5,41.0370425949282,28.9233482713514,False,Demirkapı
+T4:Topçular,T4,tram,Topçular,6,41.0416319678308,28.9195204853492,False,Topçular
+T4:Rami,T4,tram,Rami,7,41.0465729708225,28.9155789095557,False,Rami
+T4:Uluyol - Bereç,T4,tram,Uluyol - Bereç,8,41.0541472066742,28.9102553666869,False,Uluyol - Bereç
+T4:Sağmalcılar,T4,tram,Sağmalcılar,9,41.0573134416348,28.9068976958139,False,Sağmalcılar (T4)
+T4:Bosna - Çukurçeşme,T4,tram,Bosna - Çukurçeşme,10,41.0618853647446,28.9020572549817,False,Bosna - Çukurçeşme
+T4:Ali Fuat Başgil,T4,tram,Ali Fuat Başgil,11,41.0685437278609,28.8955160273481,False,Ali Fuat Başgil
+T4:Taşköprü,T4,tram,Taşköprü,12,41.0727727206285,28.8874693568408,False,Taşköprü
+T4:Karadeniz,T4,tram,Karadeniz,13,41.0752526780949,28.8823428520687,False,Karadeniz
+T4:KİPTAŞ Venezia,T4,tram,KİPTAŞ Venezia,14,41.0804748885097,28.8753942306854,False,Karadeniz Mah.
+T4:Cumhuriyet Mahallesi,T4,tram,Cumhuriyet Mahallesi,15,41.0838985215538,28.8722353202349,False,Cumhuriyet Mahallesi
+T4:50. Yıl - Baştabya,T4,tram,50. Yıl - Baştabya,16,41.0879968467165,28.8665935311132,False,50. Yıl - Baştabya
+T4:Hacı Şükrü,T4,tram,Hacı Şükrü,17,41.0928594303731,28.8640004360959,False,Hacı Şükrü
+T4:Yenimahalle,T4,tram,Yenimahalle,18,41.0998231345794,28.8629693205458,False,Yenimahalle (T4)
+T4:Sultançiftliği,T4,tram,Sultançiftliği,19,41.1062565947323,28.8605638483471,False,Sultançiftliği
+T4:Cebeci,T4,tram,Cebeci,20,41.1119296387992,28.8578023113655,False,Cebeci
+T4:Mescid-i Selam,T4,tram,Mescid-i Selam,21,41.1162376566091,28.8512311338795,False,Mescid-i Selam
+TF1:Maçka,TF1,cable car,Maçka,0,41.0447281061923,28.9939316358613,False,Maçka
+TF1:Taşkışla,TF1,cable car,Taşkışla,1,41.0435115604101,28.9903636366881,False,Taşkışla
+TF2:Eyüp,TF2,cable car,Eyüp,0,41.0498484458966,28.9343960298547,False,Eyüp
+TF2:Piyerloti,TF2,cable car,Piyerloti,1,41.0533171188148,28.9333792133168,False,Piyerloti
+M11:Gayrettepe,M11,metro,Gayrettepe,0,41.0671898751,29.0109068179,True,Gayrettepe
+M11:Kağıthane,M11,metro,Kağıthane,1,41.0801645224,28.9763643256,True,Kağıthane
+M11:Hasdal,M11,metro,Hasdal,2,41.1212997004,28.9468463059,True,Hasdal
+M11:Kemerburgaz,M11,metro,Kemerburgaz,3,41.1591296952,28.910227377,True,Kemerburgaz
+M11:Göktürk,M11,metro,Göktürk,4,41.1769563911,28.8836670921,True,Göktürk
+M11:İhsaniye,M11,metro,İhsaniye,5,41.2429601376,28.8089292147,True,İhsaniye
+M11:Yeni Havalimanı - 1,M11,metro,Yeni Havalimanı - 1,6,41.2559358205,28.7426387571,True,Yeni Havalimanı - 1
+M11:Kargo Terminali,M11,metro,Kargo Terminali,7,41.2554334556,28.7127665942,True,Kargo Terminali
+M11:Taşoluk,M11,metro,Taşoluk,8,41.2069599862,28.7159766816,True,Taşoluk
+M11:Arnavutköy,M11,metro,Arnavutköy,9,41.1791811595,28.7464186818,True,Arnavutköy
+T5:Eminönü,T5,tram,Eminönü,0,41.0182506722,28.9700504844,True,Eminönü
+T5:Küçükpazar,T5,tram,Küçükpazar,1,41.0209082584,28.9633072364,True,Haliç
+T5:Cibali,T5,tram,Cibali,2,41.0242383795,28.9603097439,True,Cibali
+T5:Fener,T5,tram,Fener,3,41.0286247834,28.9544622861,True,Fener
+T5:Balat,T5,tram,Balat,4,41.0340557692,28.9480367019,True,Balat
+T5:Ayvansaray,T5,tram,Ayvansaray,5,41.03956207,28.9439490435,True,Ayvansaray
+T5:Feshane,T5,tram,Feshane,6,41.0455174821,28.9379603124,True,Feshane
+T5:Eyüpsultan Teleferik,T5,tram,Eyüpsultan Teleferik,7,41.0504706073,28.9351655775,True,Eyüp
+T5:Eyüpsultan Devlet Hastanesi,T5,tram,Eyüpsultan Devlet Hastanesi,8,41.056729923,28.9411189488,True,Eyüpsultan Devlet Hastanesi
+T5:Silahtarağa Mahallesi,T5,tram,Silahtarağa Mahallesi,9,41.0647767596,28.9428944835,True,Silahtarağa Mahallesi
+T5:Üniversite,T5,tram,Üniversite,10,41.0698014663,28.9428477215,True,Üniversite
+T5:Alibeyköy Merkez,T5,tram,Alibeyköy Merkez,11,41.0737690827,28.9460604337,True,Alibeyköy Merkez
+T5:Alibeyköy Metro,T5,tram,Alibeyköy Metro,12,41.0784579664,28.9494471692,True,Alibeyköy
+T5:Alibeyköy Cep Otogarı,T5,tram,Alibeyköy Cep Otogarı,13,41.0868880935,28.9439170961,True,Alibeyköy Cep Otogarı
+F4:Rumeli Hisarüstü,F4,funicular,Rumeli Hisarüstü,0,41.0849124744,29.0461832253,True,Rumeli Hisarüstü
+F4:Aşiyan,F4,funicular,Aşiyan,1,41.0813857171,29.0536539042,True,Aşiyan
